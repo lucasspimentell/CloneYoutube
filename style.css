@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    font-family: "Roboto", sans-serif;
+   
+}
+
+main {
+    margin-top: 10px;
+    display: flex;
+    
+}
+
+header {
+    width: 100%;
+
+}
+
+header nav {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.nav {
+    margin: 5px 1%;
+
+    flex-shrink: 1;
+
+}
+
+#item3 {
+
+    display: flex;
+    justify-content: center;
+    flex-grow: 2;
+}
+
+#item3 input {
+    width: 40%;
+    height: 2rem;
+}
+
+#item3 button {
+    background-color: aliceblue;
+    width: 5%;
+    border: 1px solid rgba(0, 0, 0, 0.395);
+
+}
+
+#playVideoContainer{
+    display: flex;
+    justify-content: flex-end;
+    
+    width: 80%;
+
+}
+
+#playVideo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    
+
+}
+
+#playVideo h2 {
+    padding: 1%;
+
+    align-self: center;
+}
+
+#videos {
+    padding-bottom: 1%;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-end;
+    width: 20%;
+    gap: 10px;
+}
+
+.card {
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.card img{
+   width: 52%;
+}
+
+.descri{
+    
+    width: 45%;
+    font-size: 0.8rem;
+}
+
+.descri p{
+ color: #0000007c;
+}
+
+
+video {
+    width: 2rem;
+    height: 5rem;
+}
+#botoes{
+    display: flex;
+    gap: 5%;
+    width: 100%;
+    
+}
+.btnInteracao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    padding: 3px;
+    gap: 5px;
+    border: none;
+    background-color: #00000000;
+}
+
+.btnInteracao img{
+    width: 19px;
+}
+
+#inscrever{
+    background-color: red;
+    color: rgb(255, 255, 255);
+    width: 15%;
+    
+}
+
+#conta{
+    display: flex;
+    font-size: 0.9rem;
+    align-self: flex-start;
+    gap: 10px;
+}
+
+#sobre{
+    margin-top: 15px;
+    
+    font-size: 0.8rem;
+    width: 100%;
+   
+}
